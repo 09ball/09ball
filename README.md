@@ -2,10 +2,10 @@
 ```text
 languages                    | stats                        | activity                    
 ---------------------------- | ---------------------------- | ----------------------------
-python     ██████████ 100.0% | stars received             0 | starred ai-memory           
-                             | issues reported            0 | starred caveman             
-                             | pull requests              0 | starred nextjs-ollama-llm-ui
-                             | forks received             0 | starred ponytail            
-                             | contributions              3 | starred hallmark            
+python     ██████████ 100.0% | stars received             0 | starred ui-skills           
+                             | issues reported            0 | starred skills              
+                             | pull requests              0 | starred gr8r-studio         
+                             | forks received             0 | starred lint                
+                             | contributions              3 | starred ai-memory           
 ```
 <!-- STATS_END -->
