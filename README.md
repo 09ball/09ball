@@ -2,10 +2,10 @@
 ```text
 languages                    | stats                        | activity                    
 ---------------------------- | ---------------------------- | ----------------------------
-python     ████░░░░░░  44.3% | stars received             0 | merged pr in glimpse        
-c#         ███░░░░░░░  32.2% | issues reported            0 | reviewed pr in glimpse      
-php        ░░░░░░░░░░   9.4% | pull requests             19 | opened pr in glimpse        
-tsql       ░░░░░░░░░░   5.6% | forks received             0 | pushed to glimpse           
-html       ░░░░░░░░░░   3.2% | contributions              7 | deleted branch in glimpse   
+python     ████░░░░░░  41.3% | stars received             0 | merged pr in aster-demo     
+c#         ███░░░░░░░  35.7% | issues reported            0 | opened pr in aster-demo     
+php        ░░░░░░░░░░   9.2% | pull requests             22 | created branch in glimpse   
+tsql       ░░░░░░░░░░   5.8% | forks received             0 | pushed to glimpse           
+html       ░░░░░░░░░░   3.0% | contributions              7 | deleted branch in glimpse   
 ```
 <!-- STATS_END -->
