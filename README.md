@@ -2,10 +2,10 @@
 ```text
 languages                    | stats                        | activity                    
 ---------------------------- | ---------------------------- | ----------------------------
-python     ████░░░░░░  47.9% | stars received             0 | merged pr in skill-stash    
-c#         ███░░░░░░░  31.5% | issues reported            0 | opened pr in skill-stash    
-php        ░░░░░░░░░░   8.2% | pull requests             35 | pushed to skill-stash       
-tsql       ░░░░░░░░░░   5.3% | forks received             0 | created branch in skill-stas
-html       ░░░░░░░░░░   2.6% | contributions              7 | reviewed pr in skill-stash  
+python     ██████░░░░  61.1% | stars received             0 | pushed to skill-stash       
+php        █░░░░░░░░░  15.7% | issues reported            0 | starred darkline            
+tsql       █░░░░░░░░░  10.2% | pull requests             39 | merged pr in glimpse        
+html       ░░░░░░░░░░   5.1% | forks received             0 | opened pr in glimpse        
+css        ░░░░░░░░░░   2.9% | contributions              7 | merged pr in skill-stash    
 ```
 <!-- STATS_END -->
